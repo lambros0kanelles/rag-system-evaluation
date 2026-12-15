@@ -1,0 +1,7 @@
+Metric,Result
+Answerable questions,15.0
+Correct document retrieved (Top 3),15.0
+Retrieval coverage,1.0
+Average answer completeness,0.9777777777777777
+Correct refusals,5.0
+Refusal accuracy,1.0

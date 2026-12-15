@@ -1,0 +1,6 @@
+Metric,Result
+Average completeness,0.978
+Correct refusals,5.0
+Refusal accuracy,1.0
+Answerable questions,15.0
+Unanswerable questions,5.0

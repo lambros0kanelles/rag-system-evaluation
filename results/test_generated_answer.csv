@@ -1,0 +1,8 @@
+question,retrieved_document_ids,generated_answer
+What yearly financial support is available to employees who want to develop their professional skills?,"['BEN-001', 'HR-001', 'FIN-001']","Each full-time employee may request up to **€600 per calendar year** for job-related courses, books, or professional certifications.
+
+Important conditions:
+- Manager approval is required before purchasing the learning resource.
+- Reimbursement requires proof of payment and evidence of course completion (where applicable).
+- Unused budget does not roll over into the next calendar year.
+- Conference attendance is handled separately and requires department-head approval."

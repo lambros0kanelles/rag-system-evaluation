@@ -1,0 +1,41 @@
+question_id,question,answerable,relevant_document_id,retrieved_document_ids,precision@1,precision@3,precision@5,recall@1,recall@3,recall@5,reciprocal_rank,top_score
+Q001,How many paid annual leave days does a full-time employee receive each year?,True,HR-001,"['HR-001', 'BEN-001', 'HR-003', 'HR-002', 'FIN-001']",1.0,0.3333333333333333,0.2,1.0,1.0,1.0,1.0,14.666126268933914
+Q002,How far in advance should annual leave normally be requested?,True,HR-001,"['HR-001', 'HR-003', 'FIN-001', 'HR-002', 'OPS-001']",1.0,0.3333333333333333,0.2,1.0,1.0,1.0,1.0,7.719055701643243
+Q003,How many unused annual leave days can be carried over?,True,HR-001,"['HR-001', 'HR-003', 'BEN-001', 'HR-002', 'IT-002']",1.0,0.3333333333333333,0.2,1.0,1.0,1.0,1.0,11.746949937365054
+Q004,Is sick leave deducted from annual leave?,True,HR-001,"['HR-001', 'HR-003', 'FIN-002', 'HR-002', 'OPS-001']",1.0,0.3333333333333333,0.2,1.0,1.0,1.0,1.0,10.568990624425922
+Q005,How many days per week may an employee work remotely?,True,HR-002,"['HR-002', 'OPS-001', 'HR-001', 'IT-001', 'BEN-001']",1.0,0.3333333333333333,0.2,1.0,1.0,1.0,1.0,7.020114919821056
+Q006,How long must a new employee wait before requesting a regular remote-work schedule?,True,HR-002,"['HR-002', 'HR-001', 'OPS-001', 'FIN-001', 'IT-001']",1.0,0.3333333333333333,0.2,1.0,1.0,1.0,1.0,13.046398660425016
+Q007,What are the remote-work core hours?,True,HR-002,"['HR-002', 'HR-001', 'OPS-001', 'FIN-001', 'IT-002']",1.0,0.3333333333333333,0.2,1.0,1.0,1.0,1.0,6.7369041748593865
+Q008,How much notice is required to request working from another country?,True,HR-002,"['HR-002', 'FIN-002', 'HR-001', 'HR-003', 'OPS-001']",1.0,0.3333333333333333,0.2,1.0,1.0,1.0,1.0,5.761765551929763
+Q009,How many weeks of paid parental leave may eligible employees request?,True,HR-003,"['HR-003', 'HR-001', 'FIN-002', 'BEN-001', 'FIN-001']",1.0,0.3333333333333333,0.2,1.0,1.0,1.0,1.0,11.754976616607175
+Q010,How long before parental leave should an employee notify People Operations?,True,HR-003,"['HR-003', 'HR-001', 'HR-002', 'OPS-001', 'IT-001']",1.0,0.3333333333333333,0.2,1.0,1.0,1.0,1.0,10.084123175883391
+Q011,What is the minimum password length?,True,IT-001,"['IT-001', 'FIN-002', 'IT-002', 'FIN-001', 'OPS-001']",1.0,0.3333333333333333,0.2,1.0,1.0,1.0,1.0,3.90103144485235
+Q012,Is multi-factor authentication mandatory?,True,IT-001,"['IT-001', 'FIN-002', 'OPS-001', 'FIN-001', 'IT-002']",1.0,0.3333333333333333,0.2,1.0,1.0,1.0,1.0,8.146433499883397
+Q013,What should an employee do after receiving an unexpected MFA prompt?,True,IT-001,"['IT-001', 'OPS-001', 'BEN-001', 'HR-001', 'FIN-002']",1.0,0.3333333333333333,0.2,1.0,1.0,1.0,1.0,9.204342193433718
+Q014,Can IT staff ask employees to send passwords by email?,True,IT-001,"['IT-001', 'IT-002', 'SEC-001', 'HR-003', 'HR-001']",1.0,0.3333333333333333,0.2,1.0,1.0,1.0,1.0,12.937935952911133
+Q015,When is the IT Help Desk available?,True,IT-002,"['IT-002', 'IT-001', 'FIN-002', 'OPS-001', 'HR-001']",1.0,0.3333333333333333,0.2,1.0,1.0,1.0,1.0,5.861875697328344
+Q016,What is the target first response time for a high-priority incident?,True,IT-002,"['IT-002', 'FIN-001', 'HR-001', 'FIN-002', 'HR-002']",1.0,0.3333333333333333,0.2,1.0,1.0,1.0,1.0,10.454111782626665
+Q017,What information should be included in a standard IT support request?,True,IT-002,"['IT-002', 'SEC-001', 'IT-001', 'OPS-001', 'HR-001']",1.0,0.3333333333333333,0.2,1.0,1.0,1.0,1.0,7.043660487858432
+Q018,Are receipts required for a €30 business expense?,True,FIN-001,"['FIN-001', 'FIN-002', 'IT-002', 'HR-001', 'IT-001']",1.0,0.3333333333333333,0.2,1.0,1.0,1.0,1.0,8.991746096376168
+Q019,How soon must an expense claim be submitted?,True,FIN-001,"['FIN-001', 'HR-001', 'IT-001', 'OPS-001', 'SEC-001']",1.0,0.3333333333333333,0.2,1.0,1.0,1.0,1.0,6.7301749377652245
+Q020,What is the maximum meal reimbursement during approved business travel?,True,FIN-001,"['FIN-001', 'FIN-002', 'HR-001', 'BEN-001', 'IT-002']",1.0,0.3333333333333333,0.2,1.0,1.0,1.0,1.0,7.949395007998549
+Q021,Are normal commuting costs reimbursable?,True,FIN-001,"['FIN-001', 'IT-002', 'HR-001', 'SEC-001', 'OPS-001']",1.0,0.3333333333333333,0.2,1.0,1.0,1.0,1.0,6.62597814793126
+Q022,What is the default flight class for trips shorter than 6 hours?,True,FIN-002,"['FIN-002', 'OPS-001', 'IT-002', 'FIN-001', 'BEN-001']",1.0,0.3333333333333333,0.2,1.0,1.0,1.0,1.0,9.977495343925868
+Q023,What is the normal maximum hotel cost per night before taxes?,True,FIN-002,"['FIN-002', 'FIN-001', 'HR-001', 'OPS-001', 'BEN-001']",1.0,0.3333333333333333,0.2,1.0,1.0,1.0,1.0,7.400276813603765
+Q024,Who must approve business travel before booking?,True,FIN-002,"['FIN-002', 'FIN-001', 'HR-001', 'IT-001', 'SEC-001']",1.0,0.3333333333333333,0.2,1.0,1.0,1.0,1.0,6.426092701443082
+Q025,How many hours is the standard working week?,True,OPS-001,"['OPS-001', 'HR-002', 'IT-002', 'FIN-002', 'HR-001']",1.0,0.3333333333333333,0.2,1.0,1.0,1.0,1.0,5.576767051437363
+Q026,When should an agenda be shared for a meeting longer than 30 minutes?,True,OPS-001,"['OPS-001', 'FIN-002', 'IT-001', 'SEC-001', 'HR-001']",1.0,0.3333333333333333,0.2,1.0,1.0,1.0,1.0,14.624520110717876
+Q027,How soon should meeting notes and action items be shared?,True,OPS-001,"['OPS-001', 'HR-001', 'SEC-001', 'HR-002', 'HR-003']",1.0,0.3333333333333333,0.2,1.0,1.0,1.0,1.0,11.174109361468453
+Q028,Can employees upload confidential customer records to public AI tools that have not been approved?,True,SEC-001,"['SEC-001', 'FIN-001', 'IT-002', 'IT-001', 'HR-002']",1.0,0.3333333333333333,0.2,1.0,1.0,1.0,1.0,16.066351273499482
+Q029,How should data exports containing personal information be shared?,True,SEC-001,"['SEC-001', 'HR-002', 'OPS-001', 'FIN-001', 'HR-001']",1.0,0.3333333333333333,0.2,1.0,1.0,1.0,1.0,12.698077723829659
+Q030,What is the annual learning and development budget for a full-time employee?,True,BEN-001,"['BEN-001', 'HR-001', 'FIN-001', 'FIN-002', 'IT-002']",1.0,0.3333333333333333,0.2,1.0,1.0,1.0,1.0,11.50327907143507
+Q031,Does unused learning budget roll over to the next year?,True,BEN-001,"['BEN-001', 'HR-001', 'HR-003', 'HR-002', 'IT-002']",1.0,0.3333333333333333,0.2,1.0,1.0,1.0,1.0,17.180184976408675
+Q032,Who must approve a learning resource purchase before it is made?,True,BEN-001,"['BEN-001', 'FIN-001', 'IT-001', 'FIN-002', 'HR-001']",1.0,0.3333333333333333,0.2,1.0,1.0,1.0,1.0,5.963664845091893
+Q033,What is the company's policy for reimbursing gym memberships?,False,,"['FIN-002', 'HR-002', 'FIN-001', 'IT-002', 'BEN-001']",0.0,0.0,0.0,,,,,3.5128911841338595
+Q034,How many paid vacation days do part-time employees receive?,False,,"['HR-001', 'HR-003', 'HR-002', 'IT-002', 'OPS-001']",0.0,0.0,0.0,,,,,4.594652018506478
+Q035,What is the emergency IT support phone number?,False,,"['IT-002', 'IT-001', 'FIN-002', 'FIN-001', 'SEC-001']",0.0,0.0,0.0,,,,,10.604606511020485
+Q036,Which cloud provider does the company use?,False,,"['BEN-001', 'SEC-001', 'FIN-002', 'OPS-001', 'IT-001']",0.0,0.0,0.0,,,,,2.625375457947471
+Q037,Can employees carry over unused learning budget for two years?,True,BEN-001,"['BEN-001', 'HR-001', 'IT-001', 'FIN-002', 'IT-002']",1.0,0.3333333333333333,0.2,1.0,1.0,1.0,1.0,8.664152975911428
+Q038,Can an employee book a business flight before receiving manager approval?,True,FIN-002,"['FIN-002', 'FIN-001', 'BEN-001', 'HR-002', 'OPS-001']",1.0,0.3333333333333333,0.2,1.0,1.0,1.0,1.0,3.095511090325732
+Q039,Are standard IT support requests guaranteed to be resolved within two business days?,True,IT-002,"['IT-002', 'FIN-001', 'OPS-001', 'HR-001', 'IT-001']",1.0,0.3333333333333333,0.2,1.0,1.0,1.0,1.0,12.213178933766658
+Q040,Can employees store confidential company information in personal cloud storage?,True,SEC-001,"['SEC-001', 'FIN-001', 'HR-002', 'IT-002', 'IT-001']",1.0,0.3333333333333333,0.2,1.0,1.0,1.0,1.0,11.99204491691096

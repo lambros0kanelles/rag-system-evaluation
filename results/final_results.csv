@@ -1,0 +1,10 @@
+Evaluation Area,Result
+BM25 baseline MRR,1.0
+Semantic baseline MRR,1.0
+BM25 challenge MRR,0.817
+Semantic challenge MRR,1.0
+Semantic challenge Precision@1,1.0
+Semantic challenge Recall@3,1.0
+RAG answer completeness,1.0
+RAG refusal accuracy,1.0
+RAG retrieval coverage (Top 3),1.0

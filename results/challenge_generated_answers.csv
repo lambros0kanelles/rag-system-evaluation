@@ -1,0 +1,46 @@
+question,retrieved_document_ids,generated_answer,question_id,answerable,relevant_document_id
+What yearly financial support is available to employees who want to develop their professional skills?,"['BEN-001', 'HR-001', 'FIN-001']","Each full-time employee may request up to **€600 per calendar year** for job-related courses, books, or professional certifications.
+
+Important conditions:
+- Manager approval is required before purchasing the learning resource.
+- Reimbursement requires proof of payment and evidence of course completion (where applicable).
+- Unused budget does not roll over into the next calendar year.
+- Conference attendance is handled separately and requires department-head approval.",C001,True,BEN-001
+How long after making a purchase do staff have to file a claim for work-related costs?,"['FIN-001', 'HR-001', 'BEN-001']","According to **FIN‑001 (Business Expense Policy)**: “Expense claims must be submitted through the finance system **within 30 calendar days** of the purchase.”  
+
+Therefore, staff must file a claim for work‑related business expenses **no later than 30 calendar days after making the purchase**. (Note: a manager’s approval is required before Finance processes the reimbursement.)",C002,True,FIN-001
+Is there a spending ceiling for food consumed during an authorized business trip?,"['FIN-001', 'FIN-002', 'BEN-001']","Yes, the maximum reimbursement for meals during approved business travel is €35 per person per day, unless a higher limit is approved in writing in advance.",C003,True,FIN-001
+Which seating category should employees normally select when taking a relatively short flight for work?,"['FIN-002', 'OPS-001', 'HR-002']","According to **Document ID: FIN‑002 (Business Travel Policy)**:
+
+- **Economy class** is the default for flights **under 6 hours**.  
+- Only for flights **6 hours or longer** may an employee request premium economy, but that requires written manager approval.
+
+So, for a relatively short flight (typically under 6 hours), employees should normally select **Economy class**.",C004,True,FIN-002
+Who has the authority to approve accommodation costs that exceed the usual nightly allowance?,"['FIN-002', 'FIN-001', 'BEN-001']","The department head, with written approval.",C005,True,FIN-002
+How much paid time off does a full-time member of staff receive annually?,"['HR-001', 'BEN-001', 'HR-002']",Full-time employees receive 20 days of paid annual leave per calendar year.,C006,True,HR-001
+What is the final date for using vacation days transferred from the previous year?,"['HR-001', 'OPS-001', 'HR-003']","Based on the Employee Leave Policy (HR-001): Unused annual leave may be carried over up to a maximum of 5 days, and any carried-over days must be used by **31 March of the following year**.",C007,True,HR-001
+How long must someone work at the company before requesting a regular work-from-home arrangement?,"['HR-002', 'OPS-001', 'HR-003']",New employees must complete their first 30 calendar days before requesting a regular remote-work schedule.,C008,True,HR-002
+What permissions are needed before performing your job from a different country?,"['HR-002', 'SEC-001', 'IT-001']","Written approval from both the employee's manager and the People Operations team is required, at least 20 working days in advance.",C009,True,HR-002
+For how many weeks can eligible workers take paid time off after becoming parents?,"['HR-003', 'HR-001', 'HR-002']",Eligible workers may take up to 16 weeks of paid parental leave.,C010,True,HR-003
+What authentication protection must be activated on every company login?,"['IT-001', 'SEC-001', 'HR-002']","According to **Document IT‑001**, *Multi‑factor authentication (MFA) is mandatory for all company accounts*. Therefore, **multi‑factor authentication (MFA) must be activated on every company login**.  
+
+*Additional requirements noted:*  
+- Each password must be unique and contain at least 14 characters.  
+- Employees must never approve an unexpected MFA prompt.  
+- Suspected compromise or accidental disclosure should be reported immediately to the IT Help Desk.",C011,True,IT-001
+How should an employee react to a login verification request they did not initiate?,"['IT-001', 'IT-002', 'HR-002']",Employees must never approve an unexpected MFA prompt. Suspected account compromise must be reported to the IT Help Desk immediately.,C012,True,IT-001
+Where should employees submit ordinary technical assistance requests?,"['IT-002', 'SEC-001', 'HR-002']","Standard support requests should be submitted through the IT service portal.
+
+Employees should include their device asset tag, a description of the issue, and any relevant error message.",C013,True,IT-002
+What information should meeting participants receive in advance of a lengthy meeting?,"['OPS-001', 'BEN-001', 'FIN-002']","According to OPS-001, meeting organizers should share an agenda at least one working day before meetings longer than 30 minutes. This is the advance information specified for lengthy meetings in the available documents.",C014,True,OPS-001
+What security measures must be followed when transferring files containing people's personal details?,"['SEC-001', 'IT-001', 'FIN-001']","Based on the available documents:
+
+- Data exports containing personal information must be **encrypted** and shared **only through approved secure channels** (SEC-001).
+- Employees must **not** upload files with personal data to unapproved public AI tools or personal cloud storage (SEC-001).
+- Access to personal/confidential data must be limited to employees who need it for their role (SEC-001).
+- Any suspected data loss, unauthorized access, or accidental sharing must be reported to the **Security team immediately** (SEC-001).",C015,True,SEC-001
+Can employees receive financial compensation for their monthly gym subscriptions?,"['FIN-001', 'BEN-001', 'HR-001']",I cannot answer this question based on the available documents.,C016,False,
+How many paid holidays are available to employees working on a part-time contract?,"['HR-001', 'OPS-001', 'FIN-001']",I cannot answer this question based on the available documents.,C017,False,
+Does the company host its internal applications on Amazon Web Services or Microsoft Azure?,"['SEC-001', 'HR-002', 'IT-002']",I cannot answer this question based on the available documents.,C018,False,
+Does the employer provide a monthly allowance for employees' home internet bills?,"['IT-001', 'HR-002', 'FIN-001']",I cannot answer this question based on the available documents.,C019,False,
+How many years of service are required before an employee qualifies for parental leave?,"['HR-003', 'HR-001', 'HR-002']","The available documents do not specify any years of service requirement for parental leave eligibility. HR-003 states that ""eligible employees who become parents may request up to 16 weeks of paid parental leave"" and notes that entitlements are ""subject to applicable local law and eligibility requirements,"" but it does not define a minimum tenure or service period. Since this information is not present in the provided documents, I cannot answer the question based on them.",C020,False,

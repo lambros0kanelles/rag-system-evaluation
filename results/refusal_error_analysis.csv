@@ -1,0 +1,6 @@
+question_id,question,generated_answer,correct_refusal
+C016,Can employees receive financial compensation for their monthly gym subscriptions?,I cannot answer this question based on the available documents.,True
+C017,How many paid holidays are available to employees working on a part-time contract?,I cannot answer this question based on the available documents.,True
+C018,Does the company host its internal applications on Amazon Web Services or Microsoft Azure?,I cannot answer this question based on the available documents.,True
+C019,Does the employer provide a monthly allowance for employees' home internet bills?,I cannot answer this question based on the available documents.,True
+C020,How many years of service are required before an employee qualifies for parental leave?,"The available documents do not specify any years of service requirement for parental leave eligibility. HR-003 states that ""eligible employees who become parents may request up to 16 weeks of paid parental leave"" and notes that entitlements are ""subject to applicable local law and eligibility requirements,"" but it does not define a minimum tenure or service period. Since this information is not present in the provided documents, I cannot answer the question based on them.",True

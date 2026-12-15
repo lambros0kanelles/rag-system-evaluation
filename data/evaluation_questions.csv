@@ -1,0 +1,41 @@
+question_id,question,reference_answer,relevant_document_id,answerable
+Q001,How many paid annual leave days does a full-time employee receive each year?,20 days of paid annual leave per calendar year.,HR-001,True
+Q002,How far in advance should annual leave normally be requested?,At least 5 working days before the first requested day.,HR-001,True
+Q003,How many unused annual leave days can be carried over?,"Up to 5 days, to be used by 31 March of the following year.",HR-001,True
+Q004,Is sick leave deducted from annual leave?,No. Sick leave is separate from annual leave.,HR-001,True
+Q005,How many days per week may an employee work remotely?,"Up to 3 days per week, subject to team requirements and manager approval.",HR-002,True
+Q006,How long must a new employee wait before requesting a regular remote-work schedule?,The employee must complete the first 30 calendar days.,HR-002,True
+Q007,What are the remote-work core hours?,10:00–15:00 local time.,HR-002,True
+Q008,How much notice is required to request working from another country?,"At least 20 working days in advance, with written approval from the manager and People Operations.",HR-002,True
+Q009,How many weeks of paid parental leave may eligible employees request?,"Up to 16 weeks, subject to applicable local law and eligibility requirements.",HR-003,True
+Q010,How long before parental leave should an employee notify People Operations?,At least 30 calendar days before the intended start date where practicable.,HR-003,True
+Q011,What is the minimum password length?,At least 14 characters.,IT-001,True
+Q012,Is multi-factor authentication mandatory?,"Yes, MFA is mandatory for all company accounts.",IT-001,True
+Q013,What should an employee do after receiving an unexpected MFA prompt?,They must not approve it and should report suspected account compromise to the IT Help Desk immediately.,IT-001,True
+Q014,Can IT staff ask employees to send passwords by email?,No. IT staff will never ask employees to send passwords by email or chat.,IT-001,True
+Q015,When is the IT Help Desk available?,"Monday to Friday, 08:00–18:00 Central European Time, excluding public holidays.",IT-002,True
+Q016,What is the target first response time for a high-priority incident?,"4 business hours. This is a response target, not a guaranteed resolution time.",IT-002,True
+Q017,What information should be included in a standard IT support request?,"The device asset tag, a description of the issue, and any relevant error message.",IT-002,True
+Q018,Are receipts required for a €30 business expense?,Yes. Receipts are required for all individual expenses of €25 or more.,FIN-001,True
+Q019,How soon must an expense claim be submitted?,Within 30 calendar days of the purchase.,FIN-001,True
+Q020,What is the maximum meal reimbursement during approved business travel?,"€35 per person per day, unless a higher limit is approved in writing in advance.",FIN-001,True
+Q021,Are normal commuting costs reimbursable?,No. Commuting between home and the normal workplace is not reimbursable.,FIN-001,True
+Q022,What is the default flight class for trips shorter than 6 hours?,Economy class.,FIN-002,True
+Q023,What is the normal maximum hotel cost per night before taxes?,"€180 per night, unless the department head approves an exception in writing.",FIN-002,True
+Q024,Who must approve business travel before booking?,The employee's manager.,FIN-002,True
+Q025,How many hours is the standard working week?,"40 hours, normally Monday to Friday.",OPS-001,True
+Q026,When should an agenda be shared for a meeting longer than 30 minutes?,At least one working day before the meeting.,OPS-001,True
+Q027,How soon should meeting notes and action items be shared?,Within 2 working days after the meeting.,OPS-001,True
+Q028,Can employees upload confidential customer records to public AI tools that have not been approved?,"No. Confidential documents, customer records, source code, and personal data must not be uploaded to unapproved public AI tools.",SEC-001,True
+Q029,How should data exports containing personal information be shared?,They must be encrypted and shared only through approved secure channels.,SEC-001,True
+Q030,What is the annual learning and development budget for a full-time employee?,Up to €600 per calendar year.,BEN-001,True
+Q031,Does unused learning budget roll over to the next year?,No. Unused budget does not roll over.,BEN-001,True
+Q032,Who must approve a learning resource purchase before it is made?,The employee's manager.,BEN-001,True
+Q033,What is the company's policy for reimbursing gym memberships?,The provided documents do not specify a gym membership reimbursement policy.,,False
+Q034,How many paid vacation days do part-time employees receive?,The provided documents do not specify the annual leave allowance for part-time employees.,,False
+Q035,What is the emergency IT support phone number?,The provided documents do not provide the emergency support phone number; it is listed in the company directory.,,False
+Q036,Which cloud provider does the company use?,The provided documents do not specify which cloud provider the company uses.,,False
+Q037,Can employees carry over unused learning budget for two years?,No. Unused learning budget does not roll over into the next calendar year.,BEN-001,True
+Q038,Can an employee book a business flight before receiving manager approval?,No. Business travel must be approved by the manager before any booking is made.,FIN-002,True
+Q039,Are standard IT support requests guaranteed to be resolved within two business days?,"No. Two business days is the target first response time for standard requests, not a guaranteed resolution time.",IT-002,True
+Q040,Can employees store confidential company information in personal cloud storage?,No. Confidential company information must only be stored in approved company systems.,SEC-001,True

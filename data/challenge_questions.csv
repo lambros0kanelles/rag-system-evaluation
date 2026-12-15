@@ -1,0 +1,21 @@
+question_id,question,answerable,relevant_document_id
+C001,What yearly financial support is available to employees who want to develop their professional skills?,True,BEN-001
+C002,How long after making a purchase do staff have to file a claim for work-related costs?,True,FIN-001
+C003,Is there a spending ceiling for food consumed during an authorized business trip?,True,FIN-001
+C004,Which seating category should employees normally select when taking a relatively short flight for work?,True,FIN-002
+C005,Who has the authority to approve accommodation costs that exceed the usual nightly allowance?,True,FIN-002
+C006,How much paid time off does a full-time member of staff receive annually?,True,HR-001
+C007,What is the final date for using vacation days transferred from the previous year?,True,HR-001
+C008,How long must someone work at the company before requesting a regular work-from-home arrangement?,True,HR-002
+C009,What permissions are needed before performing your job from a different country?,True,HR-002
+C010,For how many weeks can eligible workers take paid time off after becoming parents?,True,HR-003
+C011,What authentication protection must be activated on every company login?,True,IT-001
+C012,How should an employee react to a login verification request they did not initiate?,True,IT-001
+C013,Where should employees submit ordinary technical assistance requests?,True,IT-002
+C014,What information should meeting participants receive in advance of a lengthy meeting?,True,OPS-001
+C015,What security measures must be followed when transferring files containing people's personal details?,True,SEC-001
+C016,Can employees receive financial compensation for their monthly gym subscriptions?,False,
+C017,How many paid holidays are available to employees working on a part-time contract?,False,
+C018,Does the company host its internal applications on Amazon Web Services or Microsoft Azure?,False,
+C019,Does the employer provide a monthly allowance for employees' home internet bills?,False,
+C020,How many years of service are required before an employee qualifies for parental leave?,False,
